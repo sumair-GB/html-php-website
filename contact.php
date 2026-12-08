@@ -32,7 +32,7 @@ include './include/head.inc.php';
         </div>
         <!-- form -->
         <?php
-        include './include/contactForm.inc.php';
+        include './include/contactFormNOPHP.inc.php';
         ?>
     </div>
 
